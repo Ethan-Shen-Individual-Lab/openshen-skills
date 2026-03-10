@@ -1,0 +1,9 @@
+{
+  "name": "ping-me",
+  "emoji": "⏰",
+  "description": "One-shot reminders via natural language. Say 'remind me...' in any language and get pinged when it's time.",
+  "requires": {
+    "bins": ["openclaw", "python3"],
+    "env": []
+  }
+}
